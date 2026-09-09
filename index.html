@@ -1,142 +1,203 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Austin Berquam | Systems Architect & AIOps Engineer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600;700&family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <nav id="navbar">
-        <div id="navbar-content">
-            <img src="images/header-logo.png" alt="Your Image">
-        </div>
-        <div id="contact-info-left">
-            <p id="first_name">Austin</p>
-            <p id="last_name">BERQUAM</p>
-            <p>319-795-6479 berquama@gmail.com</p>
-        </div>
-        <div class="label-container">
-            <div class="rounded-label">HTML</div>
-            <div class="rounded-label">CSS</div>
-            <div class="rounded-label">PHP</div>
-            <div class="rounded-label">JavaScript</div>
-            <div class="rounded-label">SQL</div>
-            <div class="rounded-label">C#</div>
-            <div class="rounded-label">Java</div>
-            <div class="rounded-label">Google</div>
-            <div class="rounded-label">Microsoft</div>
-            <div class="rounded-label">Support</div>
-        </div>
-    </nav>
-    <div class="container">
-        <div class="section" id="about">
-            <div class="section-header">
-                <h2>About</h2>
+    <!-- Background Grid Effect -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <!-- Header / Navbar -->
+    <header id="navbar">
+        <div class="nav-brand">
+            <div class="avatar-container">
+                <img src="images/header-logo.png" alt="Austin Berquam" class="avatar-img">
+                <span class="status-indicator"></span>
             </div>
-            <div class="section-content">
-                <p>As a Student Data Specialist at Keokuk Community School District (KCSD), I provide support to teachers and administrators in the use of data management systems. I manage and maintain student data, including enrollment, grades, and attendance records, ensuring accuracy and security.</p>
-                <p>I have a degree in Computer Software Development from Kirkwood Community College, where I gained a deep understanding of multiple programming languages and development frameworks. I also obtained certifications in Java Programming and .NET Development, demonstrating my proficiency and versatility as a developer.</p>
-                <p>I am looking for an opportunity to contribute my expertise to your organization and drive forward in software development. I value collaboration, innovation, and quality, and I am motivated by challenging and meaningful projects.</p>
+            <div class="brand-text">
+                <h1 class="glitch-text" data-text="AUSTIN BERQUAM">AUSTIN BERQUAM</h1>
+                <p class="role-title">&gt; I.T. Systems Architect & AIOps Engineer</p>
             </div>
         </div>
-        <div class="section" id="tech-stack">
-            <div class="section-header">
-                <h2>Tech Stack</h2>
-            </div>
-            <div class="section-content">
-                <ul>
-                    <li>Languages: HTML/CSS, Javascript, MySql, C#, Java</li>
-                    <li>Frameworks: Angular JS, Bootstrap, ASP.NET</li>
-                    <li>Tools: Visual Studio, GitHub, Microsoft Azure, Google Workspace, Wordpress, Squarespace, Wix, Shopify</li>
-                </ul>
-            </div>
+
+        <div class="contact-terminal">
+            <div class="terminal-line"><span class="prompt">LOC:</span> Denver, CO / Hybrid</div>
+            <div class="terminal-line"><span class="prompt">MAIL:</span> <a href="mailto:berquama@proton.me">berquama@proton.me</a></div>
+            <div class="terminal-line"><span class="prompt">TEL:</span> 319-795-6479</div>
         </div>
-        <div class="section" id="experience">
-            <div class="section-header">
-                <h2>Experience</h2>
+    </header>
+
+    <!-- Top Skills Ticker -->
+    <div class="skills-bar">
+        <div class="skill-tag">n8n</div>
+        <div class="skill-tag">Python</div>
+        <div class="skill-tag">Docker</div>
+        <div class="skill-tag">LLM APIs</div>
+        <div class="skill-tag">AWS (SAA-C03)</div>
+        <div class="skill-tag">Azure (AZ-104)</div>
+        <div class="skill-tag">Entra ID</div>
+        <div class="skill-tag">Intune</div>
+        <div class="skill-tag">Zero Trust</div>
+        <div class="skill-tag">RAG Architecture</div>
+        <div class="skill-tag">PowerShell</div>
+        <div class="skill-tag">Linux</div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="container">
+
+        <!-- Professional Summary -->
+        <section class="card full-width" id="about">
+            <div class="card-header">
+                <span class="card-icon">[sys.summary]</span>
+                <h2>// PROFESSIONAL SUMMARY</h2>
             </div>
-            <div class="section-content">
-                <div class="job-item">
-                    <strong>Student Data Specialist & System Administrator</strong>
-                    <em>Keokuk Community School District | Keokuk, IA</em>
-                    <strong>2020 - Present</strong>
-                    <ul>
-                        <li>Provide support to teachers and administrators in the use of data management systems.</li>
-                        <li>Manage and maintain student data, including enrollment, grades, and attendance records.</li>
-                        <li>Revamped the school website, enhancing its design and user experience, resulting in increased engagement and improved accessibility for students, parents, and staff.</li>
+            <div class="card-body">
+                <p class="lead-text">
+                    Systems Architect & AIOps Engineer specializing in hybrid cloud infrastructure, containerization, and workflow automation. Proven track record of replacing manual IT operations with automated pipelines using <strong>n8n, Python, Docker, and LLM integrations</strong> across Azure and AWS environments.
+                </p>
+            </div>
+        </section>
+
+        <!-- Technical Skills & Certifications -->
+        <section class="card" id="tech-stack">
+            <div class="card-header">
+                <span class="card-icon">[sys.stack]</span>
+                <h2>// TECHNICAL SKILLS & CERTS</h2>
+            </div>
+            <div class="card-body">
+                <div class="stack-group">
+                    <h3>&gt; Certifications</h3>
+                    <ul class="tech-list">
+                        <li>AWS Solutions Architect (SAA-C03)</li>
+                        <li>Azure Administrator (AZ-104)</li>
+                        <li>CompTIA Security+</li>
+                        <li>Azure AI Engineer (AI-102)</li>
+                        <li>AWS AI Practitioner</li>
                     </ul>
                 </div>
-                <div class="job-item">
-                    <strong>Information Security Intern</strong>
-                    <em>Transamerica | Cedar Rapids, IA</em>
-                    <strong>2019</strong>
-                    <ul>
-                        <li>Assisted with the development and implementation of security policies and procedures.</li>
-                        <li>Conducted security audits and risk assessments to identify and address potential vulnerabilities.</li>
-                        <li>Developed and delivered training to employees on security best practices.</li>
+
+                <div class="stack-group">
+                    <h3>&gt; Cloud & Security</h3>
+                    <div class="badge-grid">
+                        <span class="badge">AWS (EC2, S3, VPC)</span>
+                        <span class="badge">Azure</span>
+                        <span class="badge">Entra ID</span>
+                        <span class="badge">Intune</span>
+                        <span class="badge">Google Workspace</span>
+                        <span class="badge">Linux</span>
+                        <span class="badge">Docker</span>
+                        <span class="badge">Zero Trust</span>
+                        <span class="badge">IAM</span>
+                        <span class="badge">SSO/MFA</span>
+                    </div>
+                </div>
+
+                <div class="stack-group">
+                    <h3>&gt; Automation & AIOps</h3>
+                    <div class="badge-grid">
+                        <span class="badge highlight">Python</span>
+                        <span class="badge highlight">PowerShell</span>
+                        <span class="badge highlight">REST APIs</span>
+                        <span class="badge highlight">Webhooks</span>
+                        <span class="badge highlight">n8n</span>
+                        <span class="badge highlight">LLM Integration (OpenAI/Claude)</span>
+                        <span class="badge highlight">RAG Architecture</span>
+                        <span class="badge highlight">Postman</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section class="card span-2" id="experience">
+            <div class="card-header">
+                <span class="card-icon">[sys.logs]</span>
+                <h2>// PROFESSIONAL EXPERIENCE</h2>
+            </div>
+            <div class="card-body">
+                
+                <!-- Job 1 -->
+                <div class="experience-block">
+                    <div class="job-header">
+                        <div>
+                            <h3 class="job-title">Systems Support Analyst / AIOps Specialist</h3>
+                            <h4 class="company">Hyde Renewables Engineering <span class="location">| Denver, CO</span></h4>
+                        </div>
+                        <span class="date-badge">2024 — PRESENT</span>
+                    </div>
+                    <p class="job-desc">Oversee enterprise IT architecture, hybrid identity administration, infrastructure, and AI-driven operational automations.</p>
+                    <ul class="bullet-list">
+                        <li><strong>Zero-Touch Onboarding:</strong> Built an automated provisioning pipeline in n8n connecting Google Workspace, Entra ID, and Intune, cutting onboarding setup time by 95%.</li>
+                        <li><strong>Intelligent PO Agent:</strong> Deployed an n8n + LLM API workflow to parse unstructured purchase order emails and PDFs into structured JSON for automated routing.</li>
+                        <li><strong>Linux & Docker Infrastructure:</strong> Managed Linux servers running containerized microservices via Docker, configuring reverse proxies, SSL certificates, and backup pipelines.</li>
+                        <li><strong>Computer Vision Asset Tracking:</strong> Integrated Docker-hosted inventory tools with Vision OCR APIs to automate hardware serial number logging without manual data entry.</li>
+                        <li><strong>Identity Governance:</strong> Enforced Zero Trust controls, Conditional Access, and MFA across hybrid Google Workspace and Microsoft Entra ID environments.</li>
                     </ul>
                 </div>
-                <div class="job-item">
-                    <strong>Football and Soccer Coach</strong>
-                    <em>Keokuk Community School District | Keokuk, IA</em>
+
+                <!-- Job 2 -->
+                <div class="experience-block">
+                    <div class="job-header">
+                        <div>
+                            <h3 class="job-title">Student Data Specialist & Systems Coordinator</h3>
+                            <h4 class="company">Keokuk Community School District <span class="location">| Keokuk, IA</span></h4>
+                        </div>
+                        <span class="date-badge">2020 — 2024</span>
+                    </div>
+                    <p class="job-desc">Managed enterprise student information systems (SIS), compliance reporting, and cross-system data workflows.</p>
+                    <ul class="bullet-list">
+                        <li><strong>Automated Data Pipelines:</strong> Engineered automated data extraction scripts to ensure 100% compliance across state and federal reporting frameworks.</li>
+                        <li><strong>Identity & Access Management:</strong> Managed RBAC, endpoint access, and account provisioning for over 1,000+ district users and endpoints.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education & Projects -->
+        <section class="card full-width" id="education-projects">
+            <div class="card-header">
+                <span class="card-icon">[sys.projects]</span>
+                <h2>// EDUCATION & FEATURED PROJECTS</h2>
+            </div>
+            <div class="card-body two-column">
+                <div class="column">
+                    <h3>&gt; Education</h3>
+                    <div class="edu-card">
+                        <h4 class="edu-title">Kirkwood Community College</h4>
+                        <p class="edu-sub">AAS in Computer Software Development (2019)</p>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <h3>&gt; Featured AI Project</h3>
+                    <div class="project-card">
+                        <div class="project-tag">AIOps / RAG</div>
+                        <h4 class="project-title">Private RAG AI Assistant</h4>
+                        <p>Built a private RAG AI Assistant indexing internal IT documentation into a vector database for secure querying, rapid troubleshooting, and automated knowledge retrieval.</p>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="section" id="projects">
-            <div class="section-header">
-                <h2>Projects</h2>
-            </div>
-            <div class="section-content">
-                <p>Here are some of the projects I'm proud of:</p>
-                <ul>
-                    <li>Keokuk Community School District Website (www.keokukschools.org): Successfully launched the revamped website, resulting in improved user satisfaction, increased conversions, and enhanced online presence.</li>
-                    <li>KNZ Photography (www.knzphotography.com): Delivered a visually appealing, user-friendly, and highly functional website that aligned with the client's objectives, resulting in increased online presence, user engagement, and business growth.</li>
-                </ul>
-            </div>
-        </div>
-        <div class="section" id="education-certificates">
-            <div class="section-header">
-                <h2>Education & Certificates</h2>
-            </div>
-            <div class="section-content">
-                <div class="education-item">
-                    <h3>Kirkwood Community College</h3>
-                    <p>Computer Software Development, Information Technology</p>
-                    <p>Aug 2017 - May 2019</p>
-                    <p>Java Programming Certificate</p>
-                    <p>.NET Development Certificate</p>
-                </div>
-            </div>
-        </div>
-        <div class="section" id="other-information">
-            <div class="section-header">
-                <h2>Other Skills</h2>
-            </div>
-            <div class="section-content">
-                <h3>Skills</h3>
-                <ul>
-                    <li>Computer Repair</li>
-                    <li>Information Technology</li>
-                    <li>Problem Solving</li>
-                    <li>Communication</li>
-                    <li>Software Support</li>
-                    <li>Inventory Management</li>
-                    <li>IT Hardware Support</li>
-                    <li>Hardware</li>
-                    <li>Agile Methodologies</li>
-                    <li>C#</li>
-                    <li>Google Workspace</li>
-                    <li>HTML/CSS</li>
-                    <li>MySQL</li>
-                    <li>Java</li>
-                    <li>SQL</li>
-                    <li>Software Development</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <div id="footer">
-    </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>&copy; 2026 Austin Berquam // Systems Architect & AIOps Engineer // <span class="blink">_</span></p>
+    </footer>
+
     <script src="js/scripts.js"></script>
 </body>
+
 </html>
