@@ -6,240 +6,211 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Austin Berquam | Systems Administrator II</title>
     <meta name="description" content="Austin Berquam, Systems Administrator II in Boulder, CO. IT operations, Microsoft Entra ID and Intune, MikroTik networking, and internal automation software.">
+    <meta property="og:title" content="Austin Berquam | Systems Administrator II">
+    <meta property="og:description" content="Runs IT end to end and builds the internal software that automates it.">
+    <link rel="icon" href="images/header-logo.png">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600;700&family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 </head>
 
-<body>
-    <!-- Background Grid Effect -->
-    <div class="bg-grid"></div>
-    <div class="bg-glow"></div>
+<body data-page="resume">
+    <div class="bg-aurora"></div>
+    <div class="bg-dots"></div>
+    <div class="cursor-glow"></div>
 
-    <!-- Header / Navbar -->
-    <header id="navbar">
-        <div class="nav-brand">
-            <div class="avatar-container">
-                <img src="images/header-logo.png" alt="Austin Berquam" class="avatar-img">
-                <span class="status-indicator"></span>
-            </div>
-            <div class="brand-text">
-                <h1 class="glitch-text" data-text="AUSTIN BERQUAM">AUSTIN BERQUAM</h1>
-                <p class="role-title">&gt; Systems Administrator II</p>
+    <!-- Nav -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="images/profilepicture-800.jpg" alt="Austin Berquam">
+                <span><span class="who">austin<b>@</b>berquam:</span>~<i class="crumb"></i>$</span>
+            </a>
+            <button class="nav-toggle" aria-label="Menu">☰</button>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="projects.html">Projects</a>
             </div>
         </div>
+    </nav>
 
-        <div class="contact-terminal">
-            <div class="terminal-line"><span class="prompt">LOC:</span> Boulder, CO</div>
-            <div class="terminal-line"><span class="prompt">MAIL:</span> <a href="mailto:berquama@proton.me">berquama@proton.me</a></div>
-            <div class="terminal-line"><span class="prompt">TEL:</span> 319-795-6479</div>
-            <div class="terminal-line"><span class="prompt">LINK:</span> <a href="https://www.linkedin.com/in/austinberquam" target="_blank" rel="noopener">linkedin.com/in/austinberquam</a></div>
-        </div>
-    </header>
+    <main>
+        <!-- Hero -->
+        <header class="hero" id="about" data-path="about">
+            <div class="wrap">
+                <div class="hero-grid">
+                    <div class="reveal">
+                        <div class="eyebrow"><span class="pulse"></span> Systems Administrator II · Boulder, CO</div>
+                        <h1>Austin <span class="grad">Berquam</span></h1>
+                        <div class="typed" data-lines='["Runs IT end to end.", "Builds the software that automates it.", "Designed and deployed a network on MikroTik.", "Ships relay enclosures from design review to client."]'><span class="typed-text"></span><span class="caret"></span></div>
+                        <p class="lead">Systems Administrator with 6+ years in IT, from a 2,000-person school district to a 30-person engineering firm. Runs IT end to end and builds the internal software that automates it. Also leads procurement and assembly for an engineered relay-enclosure line, from design review to client shipment. Calm under pressure, quick to solve problems, and used to juggling several roles at once.</p>
+                        <div class="hero-actions">
+                            <a href="projects.html" class="btn primary">View projects
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            </a>
+                            <a href="mailto:berquama@proton.me" class="btn">Email me</a>
+                            <a href="resume-print.html" class="btn pdf-btn" data-pdf="resume.pdf">Download PDF</a>                        </div>
+                    </div>
 
-    <!-- Top Skills Ticker -->
-    <div class="skills-bar">
-        <div class="skill-tag">Microsoft Entra ID</div>
-        <div class="skill-tag">Intune</div>
-        <div class="skill-tag">Google Workspace</div>
-        <div class="skill-tag">SSO</div>
-        <div class="skill-tag">MikroTik</div>
-        <div class="skill-tag">Network Design</div>
-        <div class="skill-tag">Internal Web Apps</div>
-        <div class="skill-tag">Automation</div>
-        <div class="skill-tag">GitHub</div>
-        <div class="skill-tag">Unity</div>
-        <div class="skill-tag">Shopify</div>
-        <div class="skill-tag">Procurement</div>
-    </div>
+                    <div class="contact-card reveal">
+                        <div class="dots"><i></i><i></i><i></i></div>
+                        <div class="portrait-wrap"><div class="portrait" role="img" aria-label="Austin Berquam"></div></div>
+                        <div class="contact-row"><span class="k">name</span><span class="v">Austin Berquam</span></div>
+                        <div class="contact-row"><span class="k">role</span><span class="v">Systems Administrator II</span></div>
+                        <div class="contact-row"><span class="k">loc</span><span class="v">Boulder, CO</span></div>
+                        <div class="contact-row"><span class="k">mail</span><a class="v" href="mailto:berquama@proton.me">berquama@proton.me</a><button class="copy-btn" data-copy="berquama@proton.me">copy</button></div>
+                        <div class="contact-row"><span class="k">tel</span><a class="v" href="tel:+13197956479">319-795-6479</a><button class="copy-btn" data-copy="319-795-6479">copy</button></div>
+                        <div class="contact-row"><span class="k">web</span><a class="v" href="https://www.linkedin.com/in/austinberquam" target="_blank" rel="noopener">linkedin.com/in/austinberquam</a></div>
+                    </div>
+                </div>
 
-    <!-- Main Content Container -->
-    <main class="container">
-
-        <!-- Professional Summary -->
-        <section class="card full-width" id="about">
-            <div class="card-header">
-                <span class="card-icon">[sys.summary]</span>
-                <h2>// SUMMARY</h2>
+                <div class="stats">
+                    <div class="stat reveal"><div class="n"><span data-count="6">0</span><span class="u">+</span></div><div class="l">years in IT</div></div>
+                    <div class="stat reveal"><div class="n" data-count="93">0</div><div class="l">devices in inventory</div></div>
+                    <div class="stat reveal"><div class="n" data-count="49">0</div><div class="l">enclosures assembled and shipped</div></div>
+                    <div class="stat reveal"><div class="n"><span class="u">$</span><span data-count="264">0</span><span class="u">K</span></div><div class="l">in materials</div></div>
+                    <div class="stat reveal"><div class="n" data-count="10">0</div><div class="l">states shipped to</div></div>
+                    <div class="stat reveal"><div class="n" data-count="31">0</div><div class="l">cellular gateways in the field</div></div>
+                </div>
             </div>
-            <div class="card-body">
-                <p class="lead-text">
-                    Systems Administrator with 6+ years in IT, from a 2,000-person school district to a 30-person engineering firm. Runs IT end to end and builds the internal software that automates it. Also leads procurement and assembly for an engineered relay-enclosure line, from design review to client shipment. Calm under pressure, quick to solve problems, and used to juggling several roles at once.
-                </p>
+        </header>
+
+        <!-- Experience -->
+        <section id="experience" data-path="experience">
+            <div class="wrap">
+                <div class="section-head reveal"><span class="num">01.</span><h2>Experience</h2><span class="line"></span></div>
+
+                <div class="timeline">
+                    <article class="card job reveal">
+                        <div class="job-top">
+                            <div>
+                                <h3>Systems Administrator II</h3>
+                                <div class="org">Hyde Renewables Engineering <span class="loc">· Boulder, CO</span></div>
+                            </div>
+                            <div><span class="date">2024 — Present</span><span class="chev">▾</span></div>
+                        </div>
+                        <div class="job-body">
+                            <ul class="bullets">
+                                <li>Run IT for a 30-person engineering firm: onboarding and offboarding, user support, and an inventory of 93 devices.</li>
+                                <li>Built <a href="projects.html#mainframe" class="hl">Mainframe</a>, an internal IT platform that automates onboarding and tracks inventory, offboarding checklists and IT tasks synced with Asana.</li>
+                                <li>Manage identity and devices in Microsoft Entra ID and Intune, with Microsoft accounts provisioning Google Workspace.</li>
+                                <li>Designed and deployed the company's entire network on MikroTik equipment.</li>
+                                <li>Provision and support accounts across Asana, Confluence, Bluebeam, Autodesk, HubSpot and GitHub.</li>
+                            </ul>
+                            <div class="tags"><span class="tag">Entra ID</span><span class="tag">Intune</span><span class="tag">Google Workspace</span><span class="tag">MikroTik</span><span class="tag">Asana</span></div>
+                        </div>
+                    </article>
+
+                    <article class="card job reveal">
+                        <div class="job-top">
+                            <div>
+                                <h3>Procurement and Assembly Manager, Relay Department</h3>
+                                <div class="org">Hyde Renewables Engineering <span class="loc">· Boulder, CO</span></div>
+                            </div>
+                            <div><span class="date">2024 — Present</span><span class="chev">▾</span></div>
+                        </div>
+                        <div class="job-body">
+                            <ul class="bullets">
+                                <li>Review engineers' relay-enclosure designs, then source and order every part on the bill of materials.</li>
+                                <li>Assembled and shipped 49 enclosures to clients in 10 states, about $264K in materials, with 22 more in progress.</li>
+                                <li>Deploy and track 31 cellular gateways that give remote access to enclosures in the field.</li>
+                                <li>Built software that tracks each build's status, shipping, bill of materials and cost.</li>
+                            </ul>
+                            <div class="tags"><span class="tag">Procurement</span><span class="tag">Bills of materials</span><span class="tag">Cost tracking</span><span class="tag">Assembly</span></div>
+                        </div>
+                    </article>
+
+                    <article class="card job reveal">
+                        <div class="job-top">
+                            <div>
+                                <h3>Student Data Specialist</h3>
+                                <div class="org">Keokuk Community School District <span class="loc">· Keokuk, IA</span></div>
+                            </div>
+                            <div><span class="date">2020 — 2024</span><span class="chev">▾</span></div>
+                        </div>
+                        <div class="job-body">
+                            <ul class="bullets">
+                                <li>Provided IT support for a district of about 2,000 students and staff.</li>
+                                <li>Managed the district's student information system, PowerSchool.</li>
+                                <li>Compiled and submitted student data to the state every quarter.</li>
+                                <li>Head coach, High School Varsity Soccer, and assistant coach, Football.</li>
+                            </ul>
+                            <div class="tags"><span class="tag">PowerSchool</span><span class="tag">User support</span><span class="tag">State reporting</span><span class="tag">Coaching</span></div>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
         <!-- Skills -->
-        <section class="card" id="tech-stack">
-            <div class="card-header">
-                <span class="card-icon">[sys.stack]</span>
-                <h2>// SKILLS</h2>
-            </div>
-            <div class="card-body">
-                <div class="stack-group">
-                    <h3>&gt; Identity and Devices</h3>
-                    <div class="badge-grid">
-                        <span class="badge">Microsoft Entra ID</span>
-                        <span class="badge">Intune</span>
-                        <span class="badge">Google Workspace</span>
-                        <span class="badge">SSO</span>
-                        <span class="badge">Onboarding and offboarding</span>
+        <section id="skills" data-path="skills">
+            <div class="wrap">
+                <div class="section-head reveal"><span class="num">02.</span><h2>Skills</h2><span class="line"></span></div>
+                <div class="skills-grid">
+                    <div class="card skill-card reveal">
+                        <h3><span class="ic">ID</span>Identity and devices</h3>
+                        <div class="chips"><span class="chip">Microsoft Entra ID</span><span class="chip">Intune</span><span class="chip">Google Workspace</span><span class="chip">SSO</span><span class="chip">Onboarding and offboarding</span></div>
                     </div>
-                </div>
-
-                <div class="stack-group">
-                    <h3>&gt; Networking</h3>
-                    <div class="badge-grid">
-                        <span class="badge">MikroTik routing and switching</span>
-                        <span class="badge">Network design and deployment</span>
+                    <div class="card skill-card reveal">
+                        <h3><span class="ic">NET</span>Networking</h3>
+                        <div class="chips"><span class="chip">MikroTik routing and switching</span><span class="chip">Network design and deployment</span></div>
                     </div>
-                </div>
-
-                <div class="stack-group">
-                    <h3>&gt; Software</h3>
-                    <div class="badge-grid">
-                        <span class="badge highlight">Internal web apps and automation</span>
-                        <span class="badge highlight">GitHub</span>
-                        <span class="badge highlight">Unity</span>
-                        <span class="badge highlight">Shopify</span>
+                    <div class="card skill-card reveal">
+                        <h3><span class="ic">&lt;/&gt;</span>Software</h3>
+                        <div class="chips"><span class="chip">Internal web apps and automation</span><span class="chip">GitHub</span><span class="chip">Unity</span><span class="chip">Shopify</span></div>
                     </div>
-                </div>
-
-                <div class="stack-group">
-                    <h3>&gt; Business Systems</h3>
-                    <div class="badge-grid">
-                        <span class="badge">Asana</span>
-                        <span class="badge">Confluence</span>
-                        <span class="badge">HubSpot</span>
-                        <span class="badge">Bluebeam</span>
-                        <span class="badge">Autodesk / AutoCAD</span>
-                        <span class="badge">PowerSchool</span>
+                    <div class="card skill-card reveal">
+                        <h3><span class="ic">SYS</span>Business systems</h3>
+                        <div class="chips"><span class="chip">Asana</span><span class="chip">Confluence</span><span class="chip">HubSpot</span><span class="chip">Bluebeam</span><span class="chip">Autodesk / AutoCAD</span><span class="chip">PowerSchool</span></div>
                     </div>
-                </div>
-
-                <div class="stack-group">
-                    <h3>&gt; Operations</h3>
-                    <div class="badge-grid">
-                        <span class="badge">Procurement</span>
-                        <span class="badge">Bills of materials</span>
-                        <span class="badge">Cost tracking</span>
-                        <span class="badge">Inventory</span>
-                        <span class="badge">Assembly and shipping</span>
+                    <div class="card skill-card reveal">
+                        <h3><span class="ic">OPS</span>Operations</h3>
+                        <div class="chips"><span class="chip">Procurement</span><span class="chip">Bills of materials</span><span class="chip">Cost tracking</span><span class="chip">Inventory</span><span class="chip">Assembly and shipping</span></div>
                     </div>
-                </div>
-
-                <div class="stack-group">
-                    <h3>&gt; Strengths</h3>
-                    <ul class="tech-list">
-                        <li>Problem solving</li>
-                        <li>Staying steady under pressure</li>
-                        <li>Multitasking</li>
-                        <li>Coaching and team leadership</li>
-                    </ul>
+                    <div class="card skill-card reveal">
+                        <h3><span class="ic">★</span>Strengths</h3>
+                        <div class="chips"><span class="chip">Problem solving</span><span class="chip">Steady under pressure</span><span class="chip">Multitasking</span><span class="chip">Coaching and team leadership</span></div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Professional Experience -->
-        <section class="card span-2" id="experience">
-            <div class="card-header">
-                <span class="card-icon">[sys.logs]</span>
-                <h2>// EXPERIENCE</h2>
-            </div>
-            <div class="card-body">
-
-                <!-- Hyde: Systems Administrator II -->
-                <div class="experience-block">
-                    <div class="job-header">
-                        <div>
-                            <h3 class="job-title">Systems Administrator II</h3>
-                            <h4 class="company">Hyde Renewables Engineering <span class="location">| Boulder, CO</span></h4>
-                        </div>
-                        <span class="date-badge">2024 — PRESENT</span>
-                    </div>
-                    <ul class="bullet-list">
-                        <li>Run IT for a 30-person engineering firm: onboarding and offboarding, user support, and an inventory of 93 devices.</li>
-                        <li>Built Mainframe, an internal IT platform that automates onboarding and tracks inventory, offboarding checklists and IT tasks synced with Asana.</li>
-                        <li>Manage identity and devices in Microsoft Entra ID and Intune, with Microsoft accounts provisioning Google Workspace.</li>
-                        <li>Designed and deployed the company's entire network on MikroTik equipment.</li>
-                        <li>Provision and support accounts across Asana, Confluence, Bluebeam, Autodesk, HubSpot and GitHub.</li>
-                    </ul>
-                </div>
-
-                <!-- Hyde: Procurement and Assembly Manager -->
-                <div class="experience-block">
-                    <div class="job-header">
-                        <div>
-                            <h3 class="job-title">Procurement and Assembly Manager, Relay Department</h3>
-                            <h4 class="company">Hyde Renewables Engineering <span class="location">| Boulder, CO</span></h4>
-                        </div>
-                        <span class="date-badge">2024 — PRESENT</span>
-                    </div>
-                    <ul class="bullet-list">
-                        <li>Review engineers' relay-enclosure designs, then source and order every part on the bill of materials.</li>
-                        <li>Assembled and shipped 49 enclosures to clients in 10 states, about $264K in materials, with 22 more in progress.</li>
-                        <li>Deploy and track 31 cellular gateways that give remote access to enclosures in the field.</li>
-                        <li>Built software that tracks each build's status, shipping, bill of materials and cost.</li>
-                    </ul>
-                </div>
-
-                <!-- Keokuk -->
-                <div class="experience-block">
-                    <div class="job-header">
-                        <div>
-                            <h3 class="job-title">Student Data Specialist</h3>
-                            <h4 class="company">Keokuk Community School District <span class="location">| Keokuk, IA</span></h4>
-                        </div>
-                        <span class="date-badge">2020 — 2024</span>
-                    </div>
-                    <ul class="bullet-list">
-                        <li>Provided IT support for a district of about 2,000 students and staff.</li>
-                        <li>Managed the district's student information system, PowerSchool.</li>
-                        <li>Compiled and submitted student data to the state every quarter.</li>
-                        <li>Head coach, High School Varsity Soccer, and assistant coach, Football.</li>
-                    </ul>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Projects & Education -->
-        <section class="card full-width" id="education-projects">
-            <div class="card-header">
-                <span class="card-icon">[sys.projects]</span>
-                <h2>// PROJECTS &amp; EDUCATION</h2>
-            </div>
-            <div class="card-body two-column">
-                <div class="column">
-                    <h3>&gt; Projects</h3>
-                    <div class="project-card">
-                        <div class="project-tag">2025 — PRESENT</div>
-                        <h4 class="project-title">Quest Corp Creations · Founder and Project Lead</h4>
-                        <ul class="bullet-list">
+        <!-- Projects teaser + Education -->
+        <section id="education" data-path="projects &amp; education">
+            <div class="wrap">
+                <div class="section-head reveal"><span class="num">03.</span><h2>Projects &amp; Education</h2><span class="line"></span></div>
+                <div class="two">
+                    <div class="card reveal">
+                        <div class="kind">2025 — Present</div>
+                        <h3 class="t">Quest Corp Creations · Founder and Project Lead</h3>
+                        <ul class="bullets">
                             <li>Lead a part-time team of six building tabletop and video games, including the Inquisition card game and Descent, a 2D roguelike in Unity headed for Steam.</li>
                             <li>Built and run the company's Shopify store and the team's planning tools, including an AI-agent workflow that coordinates art, lore, game development and balance testing.</li>
                         </ul>
+                        <a href="projects.html" class="link-arrow">See all projects with screenshots →</a>
                     </div>
-                </div>
-
-                <div class="column">
-                    <h3>&gt; Education</h3>
-                    <div class="edu-card">
-                        <h4 class="edu-title">Kirkwood Community College</h4>
-                        <p class="edu-sub">AAS, Computer Software Development · 2019</p>
+                    <div class="card reveal">
+                        <div class="kind">Education</div>
+                        <h3 class="t">AAS, Computer Software Development</h3>
+                        <p class="muted">Kirkwood Community College · 2019</p>
                     </div>
                 </div>
             </div>
         </section>
-
     </main>
 
-    <!-- Footer -->
-    <footer id="footer">
-        <p>&copy; 2026 Austin Berquam // Systems Administrator II // <span class="blink">_</span></p>
+    <footer>
+        <div class="wrap">
+            <span>© 2026 Austin Berquam</span>
+            <span><a href="mailto:berquama@proton.me">Email</a> · <a href="https://www.linkedin.com/in/austinberquam" target="_blank" rel="noopener">LinkedIn</a> · <a href="projects.html">Projects</a></span>
+        </div>
     </footer>
 
+    <div class="toast"></div>
     <script src="js/scripts.js"></script>
 </body>
 

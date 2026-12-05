@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Austin Berquam</title>
+    <meta name="description" content="Projects by Austin Berquam: Mainframe IT platform, relay build tracker, Quest Corp Creations games and store, and more.">
+    <link rel="icon" href="images/header-logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body data-page="projects">
+    <div class="bg-aurora"></div>
+    <div class="bg-dots"></div>
+    <div class="cursor-glow"></div>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="images/profilepicture-800.jpg" alt="Austin Berquam">
+                <span><span class="who">austin<b>@</b>berquam:</span>~/projects<i class="crumb"></i>$</span>
+            </a>
+            <button class="nav-toggle" aria-label="Menu">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Resume</a>
+                <a href="index.html#experience">Experience</a>
+                <a href="index.html#skills">Skills</a>
+                <a href="projects.html" class="active">Projects</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="wrap">
+        <header class="page-hero reveal" id="top" data-path="overview">
+            <div class="eyebrow"><span class="pulse"></span> Things I've built</div>
+            <h1>Projects</h1>
+            <p>Internal tools I built at Hyde Renewables Engineering, and the games, store and planning tools behind Quest Corp Creations. Click a screenshot to open the gallery.</p>
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="it">IT &amp; Automation</button>
+                <button class="filter" data-filter="games">Games</button>
+                <button class="filter" data-filter="web">Web</button>
+            </div>
+        </header>
+
+        <div class="projects-grid">
+
+            <!-- Mainframe -->
+            <article class="card project featured reveal" id="mainframe" data-cat="it" data-path="mainframe">
+                <div class="shot" data-images="images/projects/mainframe-1.png,images/projects/mainframe-2.png,images/projects/mainframe-3.png" data-title="Mainframe">
+                    <img alt="Mainframe screenshot" loading="lazy">
+                    <div class="ph"><span class="big">Mainframe</span>screenshot coming soon</div>
+                    <span class="count"></span>
+                </div>
+                <div class="project-body">
+                    <div class="project-meta"><span class="kind">Hyde Renewables Engineering · Internal IT platform</span><span class="status live">In use</span></div>
+                    <h3>Mainframe</h3>
+                    <p>An internal IT platform that automates onboarding and tracks inventory, offboarding checklists and IT tasks synced with Asana.</p>
+                    <ul class="bullets">
+                        <li>Supports IT for a 30-person engineering firm and an inventory of 93 devices.</li>
+                        <li>Works alongside Microsoft Entra ID and Intune, with Microsoft accounts provisioning Google Workspace.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">Internal web app</span><span class="tag">Automation</span><span class="tag">Asana</span><span class="tag">Entra ID</span><span class="tag">Intune</span></div>
+                </div>
+            </article>
+
+            <!-- Descent -->
+            <article class="card project featured reveal" id="descent" data-cat="games" data-path="descent">
+                <div class="shot" data-images="images/projects/descent-1.png,images/projects/descent-2.png,images/projects/descent-3.png" data-title="Descent">
+                    <img alt="Descent screenshot" loading="lazy">
+                    <div class="ph"><span class="big">Descent</span>screenshot coming soon</div>
+                    <span class="count"></span>
+                </div>
+                <div class="project-body">
+                    <div class="project-meta"><span class="kind">Quest Corp Creations · Video game</span><span class="status dev">In development</span></div>
+                    <h3>Descent</h3>
+                    <p>A top-down 2D roguelike RPG built in Unity and headed for Steam. You lead a small party out of the city of Azuria through Azurestone Waystones to cleanse corrupted lands, one 20-wave Descent at a time.</p>
+                    <ul class="bullets">
+                        <li><strong>World:</strong> set in Questoria, my original world, during "The Azure Peace," a century after the War of Ardenor. Corruption is making enemies stronger, and the first villain, the Bandit King of Verdant Fields, uses a corrupted Azurestone crystal to call purple storms.</li>
+                        <li><strong>Core loop:</strong> manage party, gear and shops in the city hub, then pick a Descent from the map. Each one is 20 timed waves across 4 rooms, with mini-bosses at waves 5, 10 and 15 and a final boss at wave 20.</li>
+                        <li><strong>Combat:</strong> companions fight on their own while you control movement, dash, light and heavy attacks, and abilities. Between waves you spend "flames" on upgrades, and clearing rooms unlocks journal and lore entries.</li>
+                        <li><strong>Designed so far:</strong> 13 levels (7 main Descents, 5 side trials, 1 secret Descent), 2 bosses, 6 enemy types, 8 weapon types and 33 NPCs.</li>
+                        <li><strong>Playable in development:</strong> Verdant Fields with a weather system, the Rootwarden boss fight, all 8 weapons, the wave upgrade system, the armor HUD and building interiors.</li>
+                        <li><strong>My role:</strong> I lead the project and direct the team's game development, pixel art, audio and lore through Quest Room.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">Unity</span><span class="tag">2D</span><span class="tag">Roguelike RPG</span><span class="tag">Pixel art</span><span class="tag">Project lead</span></div>
+                </div>
+            </article>
+
+            <!-- Hyde HQ (relay build tracker) -->
+            <article class="card project reveal" id="hyde-hq" data-cat="it" data-path="hyde-hq">
+                <div class="shot" data-images="images/projects/relay-tracker-1.png,images/projects/relay-tracker-2.png" data-title="Hyde HQ">
+                    <img alt="Hyde HQ relay registry screenshot" loading="lazy">
+                    <div class="ph"><span class="big">Hyde HQ</span>screenshot coming soon</div>
+                    <span class="count"></span>
+                </div>
+                <div class="project-body">
+                    <div class="project-meta"><span class="kind">Hyde Renewables Engineering · Relay Department</span><span class="status live">In use</span></div>
+                    <h3>Hyde HQ</h3>
+                    <p>Relay build tracker: software that tracks each relay-enclosure build's status, shipping, bill of materials and cost.</p>
+                    <ul class="bullets">
+                        <li>49 enclosures assembled and shipped to clients in 10 states, about $264K in materials, with 22 more in progress.</li>
+                        <li>31 cellular gateways deployed and tracked for remote access to enclosures in the field.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">Internal web app</span><span class="tag">Bills of materials</span><span class="tag">Cost tracking</span></div>
+                </div>
+            </article>
+
+            <!-- Inquisition -->
+            <article class="card project reveal" id="inquisition" data-cat="games" data-path="inquisition">
+                <div class="shot" data-images="images/projects/inquisition-1.png,images/projects/inquisition-2.png,images/projects/inquisition-3.png,images/projects/inquisition-playtest-1.png,images/projects/inquisition-playtest-2.png" data-title="Inquisition">
+                    <img alt="Inquisition card game" loading="lazy">
+                    <div class="ph"><span class="big">Inquisition</span>screenshot coming soon</div>
+                    <span class="count"></span>
+                </div>
+                <div class="project-body">
+                    <div class="project-meta"><span class="kind">Quest Corp Creations · Tabletop card game</span><span class="status live">On sale</span></div>
+                    <h3>Inquisition</h3>
+                    <p>A physical tabletop card game sold on the Quest Corp store. A 58-card Final Edition is being finished for print with The Game Crafter.</p>
+                    <ul class="bullets">
+                        <li>Browser Playtest and Score Companion pages live on the store.</li>
+                        <li>Balanced with a rules simulator run over thousands of simulated games, keeping every role at a 42–58% win rate.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">Card game</span><span class="tag">Game balance</span><span class="tag">Print design</span></div>
+                    <div class="project-links"><a href="https://questcorpcreations.com" target="_blank" rel="noopener">Visit store →</a></div>
+                </div>
+            </article>
+
+            <!-- Quest Corp store -->
+            <article class="card project reveal" id="store" data-cat="web" data-path="store">
+                <div class="shot" data-images="images/projects/questcorp-store-1.png,images/projects/questcorp-store-2.png" data-title="questcorpcreations.com">
+                    <img alt="Quest Corp Creations store" loading="lazy">
+                    <div class="ph"><span class="big">questcorpcreations.com</span>screenshot coming soon</div>
+                    <span class="count"></span>
+                </div>
+                <div class="project-body">
+                    <div class="project-meta"><span class="kind">Quest Corp Creations · Shopify store</span><span class="status live">Live since Jan 2025</span></div>
+                    <h3>Quest Corp Creations Store</h3>
+                    <p>The company's Shopify store, built and run by me. It carries the games, game lore pages, and the Inquisition Playtest and Score Companion pages.</p>
+                    <div class="tags"><span class="tag">Shopify</span><span class="tag">E-commerce</span><span class="tag">Web</span></div>
+                    <div class="project-links"><a href="https://questcorpcreations.com" target="_blank" rel="noopener">questcorpcreations.com →</a></div>
+                </div>
+            </article>
+
+            <!-- Quest Room -->
+            <article class="card project reveal" id="quest-room" data-cat="it games" data-path="quest-room">
+                <div class="shot" data-images="images/projects/quest-room-1.png,images/projects/quest-room-2.png" data-title="Quest Room">
+                    <img alt="Quest Room app" loading="lazy">
+                    <div class="ph"><span class="big">Quest Room</span>screenshot coming soon</div>
+                    <span class="count"></span>
+                </div>
+                <div class="project-body">
+                    <div class="project-meta"><span class="kind">Quest Corp Creations · Planning tool</span><span class="status live">In use</span></div>
+                    <h3>Quest Room</h3>
+                    <p>A custom Node.js app that runs the team's AI-agent workflow. A manager agent splits requests into tasks for specialist agents covering lore, Unity development, pixel art and audio, print card design, balance testing and the Shopify site.</p>
+                    <ul class="bullets">
+                        <li>Tracks work on a task board and asks for approval before any change is made.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">Node.js</span><span class="tag">AI agents</span><span class="tag">Workflow automation</span></div>
+                </div>
+            </article>
+
+            <!-- Hub of Abraxis -->
+            <article class="card project reveal" id="hub" data-cat="it" data-path="hub-of-abraxis">
+                <div class="shot" data-images="images/projects/hub-1.png,images/projects/hub-2.png,images/projects/hub-3.png" data-title="Hub of Abraxis">
+                    <img alt="Hub of Abraxis" loading="lazy">
+                    <div class="ph"><span class="big">Hub of Abraxis</span>screenshot coming soon</div>
+                    <span class="count"></span>
+                </div>
+                <div class="project-body">
+                    <div class="project-meta"><span class="kind">Personal · AI agent hub</span><span class="status live">In use</span></div>
+                    <h3>Hub of Abraxis</h3>
+                    <p>My personal command center: a team of AI agents working on top of my Anytype notes, each with its own job: career, finances, investments, media, a 3D print shop and training, coordinated by a manager agent.</p>
+                    <ul class="bullets">
+                        <li>A home page with a "Today" row (today's workout, what to watch next, the print queue, finances), a to-do list, and alerts that also reach my phone.</li>
+                        <li>An "Ask the Manager anything" bar routes requests to the right agent.</li>
+                        <li>Agents keep checklists I can tick off, and changes that matter wait for my approval.</li>
+                        <li>Connects to Quest Room, so the game team and the personal agents can pass work to each other.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">AI agents</span><span class="tag">Anytype</span><span class="tag">Automation</span><span class="tag">Dashboard</span></div>
+                </div>
+            </article>
+
+            <!-- Resume website -->
+            <article class="card project reveal" id="resume-site" data-cat="web" data-path="resume-site">
+                <div class="shot" data-images="images/projects/resume-site-1.png" data-title="Resume website">
+                    <img alt="Resume website" loading="lazy">
+                    <div class="ph"><span class="big">This site</span>you're looking at it</div>
+                    <span class="count"></span>
+                </div>
+                <div class="project-body">
+                    <div class="project-meta"><span class="kind">Personal · Website</span><span class="status live">Live</span></div>
+                    <h3>Resume Website</h3>
+                    <p>This site: an HTML, CSS and JavaScript resume and project gallery with no frameworks, hosted on GitHub Pages.</p>
+                    <ul class="bullets">
+                        <li><strong>Path rail:</strong> a traceroute-style trace beside the content that follows you as you scroll, lights up each section, and jumps to any section when clicked.</li>
+                        <li><strong>Interactive resume:</strong> typed headline, stat counters that count up on scroll, collapsible jobs on a timeline, and one-click copy for email and phone.</li>
+                        <li><strong>Project gallery:</strong> filter buttons by category, and screenshot galleries in a lightbox with keyboard and swipe controls.</li>
+                        <li><strong>Works everywhere:</strong> responsive down to phones (the trace shrinks to a dots-only rail), print-friendly, and respects reduced-motion settings.</li>
+                        <li><strong>Privacy first:</strong> work screenshots are blurred before publishing, and the unblurred originals are kept out of the public repo.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+                    <div class="project-links"><a href="https://github.com/Abraxisss/Resume" target="_blank" rel="noopener">Source on GitHub →</a></div>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>© 2026 Austin Berquam</span>
+            <span><a href="index.html">Resume</a> · <a href="mailto:berquama@proton.me">Email</a> · <a href="https://www.linkedin.com/in/austinberquam" target="_blank" rel="noopener">LinkedIn</a></span>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+        <button class="lb-btn lb-close" aria-label="Close">✕</button>
+        <button class="lb-btn lb-prev" aria-label="Previous">‹</button>
+        <img alt="">
+        <button class="lb-btn lb-next" aria-label="Next">›</button>
+        <div class="lb-cap"></div>
+    </div>
+
+    <div class="toast"></div>
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Austin Berquam - Resume</title>
+<link rel="icon" href="images/header-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  @page { size: letter; margin: 0.5in 0.55in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #111827; --sub: #4b5563; --line: #d1d5db; --accent: #0f766e; }
+  body { font-family: 'Inter', Arial, sans-serif; color: var(--ink); font-size: 10pt; line-height: 1.38; background: #e5e7eb; }
+  .page { width: 8.5in; min-height: 11in; margin: 24px auto; background: #fff; padding: 0.5in 0.55in; box-shadow: 0 6px 30px rgba(0,0,0,.15); }
+  .bar { width: 8.5in; margin: 20px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-family: inherit; }
+  .bar button, .bar a { font: 600 13px Inter, sans-serif; padding: 9px 14px; border-radius: 8px; border: 1px solid #9ca3af; background: #fff; color: #111; cursor: pointer; text-decoration: none; }
+  .bar button { background: #0f766e; color: #fff; border-color: #0f766e; }
+
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 8px; margin-bottom: 10px; }
+  h1 { font-size: 22pt; font-weight: 800; letter-spacing: -0.3px; line-height: 1.1; }
+  h1 span { color: var(--accent); font-weight: 600; font-size: 12pt; letter-spacing: 0; margin-left: 6px; }
+  .contact { margin-top: 5px; color: var(--sub); font-size: 9.3pt; }
+  .contact a { color: var(--sub); text-decoration: none; }
+  .contact .sep { margin: 0 6px; color: var(--line); }
+
+  h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: 1.4px; color: var(--accent); font-weight: 700; margin: 12px 0 5px; padding-bottom: 2px; border-bottom: 1px solid var(--line); }
+  p.summary { color: #1f2937; }
+
+  .role { margin-top: 7px; break-inside: avoid; }
+  .role-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .role-title { font-weight: 700; }
+  .role-org { color: var(--sub); font-weight: 500; }
+  .dates { color: var(--sub); font-size: 9.3pt; white-space: nowrap; }
+  .company { font-weight: 700; font-size: 10.5pt; margin-top: 8px; }
+  .company span { color: var(--sub); font-weight: 400; }
+  ul { margin: 3px 0 0 16px; }
+  li { margin: 1.5px 0; padding-left: 2px; }
+  li::marker { color: var(--accent); }
+
+  .skills { display: grid; grid-template-columns: 1.55in 1fr; row-gap: 2px; column-gap: 8px; }
+  .skills dt { font-weight: 600; }
+  .skills dd { color: #1f2937; }
+
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .page { width: auto; min-height: 0; margin: 0; padding: 0; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="index.html">← Back to site</a>
+  <button onclick="window.print()">Save as PDF</button>
+</div>
+
+<main class="page">
+  <header>
+    <h1>Austin Berquam <span>Systems Administrator II</span></h1>
+    <div class="contact">
+      Boulder, CO<span class="sep">|</span><a href="mailto:berquama@proton.me">berquama@proton.me</a><span class="sep">|</span>319-795-6479<span class="sep">|</span><a href="https://www.linkedin.com/in/austinberquam">linkedin.com/in/austinberquam</a><span class="sep">|</span><a href="https://berquama.github.io/Resume/">berquama.github.io/Resume</a>
+    </div>
+  </header>
+
+  <h2>Summary</h2>
+  <p class="summary">Systems Administrator with 6+ years in IT, from a 2,000-person school district to a 30-person engineering firm. Runs IT end to end and builds the internal software that automates it. Also leads procurement and assembly for an engineered relay-enclosure line, from design review to client shipment. Calm under pressure, quick to solve problems, and used to juggling several roles at once.</p>
+
+  <h2>Experience</h2>
+  <div class="company">Hyde Renewables Engineering <span>· Boulder, CO</span></div>
+
+  <div class="role">
+    <div class="role-head"><div class="role-title">Systems Administrator II</div><div class="dates">2024 – Present</div></div>
+    <ul>
+      <li>Run IT for a 30-person engineering firm: onboarding and offboarding, user support, and an inventory of 93 devices.</li>
+      <li>Built Mainframe, an internal IT platform that automates onboarding and tracks inventory, offboarding checklists and IT tasks synced with Asana.</li>
+      <li>Manage identity and devices in Microsoft Entra ID and Intune, with Microsoft accounts provisioning Google Workspace.</li>
+      <li>Designed and deployed the company's entire network on MikroTik equipment.</li>
+      <li>Provision and support accounts across Asana, Confluence, Bluebeam, Autodesk, HubSpot and GitHub.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head"><div class="role-title">Procurement and Assembly Manager, Relay Department</div><div class="dates">2024 – Present</div></div>
+    <ul>
+      <li>Review engineers' relay-enclosure designs, then source and order every part on the bill of materials.</li>
+      <li>Assembled and shipped 49 enclosures to clients in 10 states, about $264K in materials, with 22 more in progress.</li>
+      <li>Deploy and track 31 cellular gateways that give remote access to enclosures in the field.</li>
+      <li>Built software that tracks each build's status, shipping, bill of materials and cost.</li>
+    </ul>
+  </div>
+
+  <div class="company">Keokuk Community School District <span>· Keokuk, IA</span></div>
+  <div class="role">
+    <div class="role-head"><div class="role-title">Student Data Specialist</div><div class="dates">2020 – 2024</div></div>
+    <ul>
+      <li>Provided IT support for a district of about 2,000 students and staff.</li>
+      <li>Managed the district's student information system, PowerSchool.</li>
+      <li>Compiled and submitted student data to the state every quarter.</li>
+      <li>Head coach, High School Varsity Soccer, and assistant coach, Football.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="role">
+    <div class="role-head"><div><span class="role-title">Quest Corp Creations</span> <span class="role-org">· Founder and Project Lead</span></div><div class="dates">2025 – Present</div></div>
+    <ul>
+      <li>Lead a part-time team of six building tabletop and video games, including the Inquisition card game and Descent, a 2D roguelike in Unity headed for Steam.</li>
+      <li>Built and run the company's Shopify store and the team's planning tools, including an AI-agent workflow that coordinates art, lore, game development and balance testing.</li>
+    </ul>
+  </div>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Identity and devices</dt><dd>Microsoft Entra ID, Intune, Google Workspace, SSO, onboarding and offboarding</dd>
+    <dt>Networking</dt><dd>MikroTik routing and switching, network design and deployment</dd>
+    <dt>Software</dt><dd>Internal web apps and automation, GitHub, Unity, Shopify</dd>
+    <dt>Business systems</dt><dd>Asana, Confluence, HubSpot, Bluebeam, Autodesk / AutoCAD, PowerSchool</dd>
+    <dt>Operations</dt><dd>Procurement, bills of materials, cost tracking, inventory, assembly and shipping</dd>
+    <dt>Strengths</dt><dd>Problem solving, staying steady under pressure, multitasking, coaching and team leadership</dd>
+  </dl>
+
+  <h2>Education</h2>
+  <div class="role-head"><div><span class="role-title">AAS, Computer Software Development</span> <span class="role-org">· Kirkwood Community College</span></div><div class="dates">2019</div></div>
+</main>
+</body>
+</html>

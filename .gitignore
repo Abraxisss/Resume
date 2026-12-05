@@ -1,0 +1,12 @@
+# Unredacted original screenshots: never publish these.
+# Redacted copies live in images/projects/.
+images/Mainframe-1.png
+images/RelayTracker.png
+images/QuestRoom.png
+images/HubofAbraxis.png
+images/ResumeWebsite.png
+images/raw/
+# Full-size photo (the site uses profilepicture-800.jpg)
+images/profilepicture.jpg
+# Local helper tools, not part of the site
+tools/
