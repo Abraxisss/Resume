@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const page = document.body.dataset.page;
 
     /* ---------- Nav: scrolled state, mobile toggle, active section ---------- */
     const nav = document.querySelector('.nav');
@@ -241,7 +242,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     /* ---------- Path rail: a network trace through each section ---------- */
     window.openLightbox = openLightbox;
-    const page = document.body.dataset.page;
     const isProjects = page !== 'resume';
     const railRoot = document.body.dataset.root || (isProjects ? '~/projects' : '~/resume');
     const railFoot = page === 'project'
