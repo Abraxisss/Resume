@@ -84,7 +84,7 @@ window.PROJECTS = [
     kind: 'Hyde Renewables Engineering · Relay Department',
     status: { label: 'In use · Beta', cls: 'live' },
     tagline: 'The software I built to track every relay-enclosure build: its status, bill of materials, shipping and cost, from design review to client delivery.',
-    images: ['images/projects/relay-tracker-2.png'],
+    images: ['images/projects/relay-tracker-1.png', 'images/projects/relay-tracker-2.png'],
     tags: ['Internal web app', 'Bills of materials', 'Cost tracking', 'Procurement', 'Shipping'],
     stats: [
       { n: '49', l: 'enclosures shipped' },
