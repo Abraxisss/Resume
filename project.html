@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project | Austin Berquam</title>
+    <meta name="description" content="Project details by Austin Berquam.">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <meta name="theme-color" content="#0b0f17">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body data-page="project" data-root="~/projects">
+    <div class="bg-aurora"></div>
+    <div class="bg-dots"></div>
+    <div class="cursor-glow"></div>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="images/profilepicture-800.jpg" alt="Austin Berquam">
+                <span><span class="who">austin<b>@</b>berquam:</span>~/projects<i class="proj-crumb"></i><i class="crumb"></i>$</span>
+            </a>
+            <button class="nav-toggle" aria-label="Menu">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Resume</a>
+                <a href="index.html#experience">Experience</a>
+                <a href="index.html#skills">Skills</a>
+                <a href="projects.html" class="active">Projects</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="wrap" id="project-root">
+        <!-- Filled in by js/project-page.js from js/projects-data.js -->
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>© 2026 Austin Berquam</span>
+            <span><a href="index.html">Resume</a> · <a href="projects.html">Projects</a> · <a href="mailto:berquama@proton.me">Email</a> · <a href="https://www.linkedin.com/in/austinberquam" target="_blank" rel="noopener">LinkedIn</a></span>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+        <button class="lb-btn lb-close" aria-label="Close">✕</button>
+        <button class="lb-btn lb-prev" aria-label="Previous">‹</button>
+        <img alt="">
+        <button class="lb-btn lb-next" aria-label="Next">›</button>
+        <div class="lb-cap"></div>
+    </div>
+
+    <div class="toast"></div>
+    <script src="js/projects-data.js"></script>
+    <script src="js/project-page.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>

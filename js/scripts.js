@@ -149,6 +149,23 @@ document.addEventListener('DOMContentLoaded', () => {
             .catch(() => {});
     }
 
+    /* ---------- "Read the full story" links on project cards ---------- */
+    if (page === 'projects') {
+        document.querySelectorAll('.project[id]').forEach(card => {
+            const url = `project.html?p=${card.id}`;
+            const body = card.querySelector('.project-body');
+            const h3 = card.querySelector('h3');
+            if (h3 && !h3.querySelector('a')) h3.innerHTML = `<a href="${url}">${h3.innerHTML}</a>`;
+            if (body) {
+                const a = document.createElement('a');
+                a.className = 'read-more';
+                a.href = url;
+                a.textContent = 'Read the full story →';
+                body.appendChild(a);
+            }
+        });
+    }
+
     /* ---------- Project filters ---------- */
     const filters = document.querySelectorAll('.filter');
     filters.forEach(f => f.addEventListener('click', () => {
@@ -223,14 +240,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /* ---------- Path rail: a network trace through each section ---------- */
-    const isProjects = document.body.dataset.page === 'projects';
+    window.openLightbox = openLightbox;
+    const page = document.body.dataset.page;
+    const isProjects = page !== 'resume';
+    const railRoot = document.body.dataset.root || (isProjects ? '~/projects' : '~/resume');
+    const railFoot = page === 'project'
+        ? '<a href="projects.html">← cd ~/projects</a>'
+        : isProjects ? '<a href="index.html">← cd ~/resume</a>' : '<a href="projects.html">→ cd ~/projects</a>';
     const rail = document.createElement('aside');
     rail.className = 'path-rail';
     rail.setAttribute('aria-label', 'Section path');
     rail.innerHTML = `
-        <div class="rail-head">$ traceroute <b>${isProjects ? '~/projects' : '~/resume'}</b></div>
+        <div class="rail-head">$ traceroute <b>${railRoot}</b></div>
         <div class="rail-track"><div class="rail-line"></div><div class="rail-fill"></div><div class="rail-packet"></div></div>
-        <div class="rail-foot">${isProjects ? '<a href="index.html">← cd ~/resume</a>' : '<a href="projects.html">→ cd ~/projects</a>'}</div>`;
+        <div class="rail-foot">${railFoot}</div>`;
     document.body.append(rail);
     document.body.classList.add('has-rail');
 
@@ -278,7 +301,7 @@ document.addEventListener('DOMContentLoaded', () => {
             n.classList.toggle('active', i === idx);
             n.classList.toggle('passed', i < idx);
         });
-        if (crumb) crumb.textContent = idx === 0 && !isProjects ? '' : '/' + stops[idx].dataset.path.replace(/\s*&\s*/g, '-').replace(/\s+/g, '-');
+        if (crumb) crumb.textContent = idx === 0 && page !== 'projects' ? '' : '/' + stops[idx].dataset.path.replace(/\s*&\s*/g, '-').replace(/\s+/g, '-');
     };
 
     let ticking = false;
