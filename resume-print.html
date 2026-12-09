@@ -18,28 +18,31 @@
   .bar button, .bar a { font: 600 13px Inter, sans-serif; padding: 9px 14px; border-radius: 8px; border: 1px solid #9ca3af; background: #fff; color: #111; cursor: pointer; text-decoration: none; }
   .bar button { background: #0f766e; color: #fff; border-color: #0f766e; }
 
-  header { border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin-bottom: 6px; }
-  h1 { font-size: 19pt; font-weight: 800; letter-spacing: -0.3px; line-height: 1.1; }
-  h1 span { color: var(--accent); font-weight: 600; font-size: 11pt; letter-spacing: 0; margin-left: 6px; }
-  .contact { margin-top: 4px; color: var(--sub); font-size: 8.6pt; white-space: nowrap; }
+  /* --s scales the spacing and --lh adds line height; the script below tunes both so the page is exactly full */
+  .page { --s: 1; --lh: 0; line-height: calc(1.3 + var(--lh)); }
+
+  header { border-bottom: 2px solid var(--accent); padding-bottom: calc(6px * var(--s)); margin-bottom: calc(6px * var(--s)); }
+  h1 { font-size: 22pt; font-weight: 800; letter-spacing: -0.4px; line-height: 1.1; }
+  h1 span { color: var(--accent); font-weight: 600; font-size: 12.5pt; letter-spacing: 0; margin-left: 8px; }
+  .contact { margin-top: calc(4px * var(--s)); color: var(--sub); font-size: 8.8pt; white-space: nowrap; }
   .contact a { color: var(--sub); text-decoration: none; }
   .contact .sep { margin: 0 5px; color: var(--line); }
 
-  h2 { font-size: 9.3pt; text-transform: uppercase; letter-spacing: 1.3px; color: var(--accent); font-weight: 700; margin: 8px 0 3px; padding-bottom: 1px; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1.4px; color: var(--accent); font-weight: 700; margin: calc(9px * var(--s)) 0 calc(4px * var(--s)); padding-bottom: 2px; border-bottom: 1px solid var(--line); }
   p.summary { color: #1f2937; }
 
-  .role { margin-top: 4px; break-inside: avoid; }
+  .role { margin-top: calc(5px * var(--s)); break-inside: avoid; }
   .role-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-  .role-title { font-weight: 700; }
+  .role-title { font-weight: 700; font-size: 9.8pt; }
   .role-org { color: var(--sub); font-weight: 500; }
   .dates { color: var(--sub); font-size: 8.8pt; white-space: nowrap; }
-  .company { font-weight: 700; font-size: 9.8pt; margin-top: 5px; }
-  .company span { color: var(--sub); font-weight: 400; }
-  ul { margin: 2px 0 0 15px; }
-  li { margin: 0.5px 0; padding-left: 2px; }
+  .company { font-weight: 700; font-size: 10.8pt; margin-top: calc(6px * var(--s)); }
+  .company span { color: var(--sub); font-weight: 400; font-size: 9.5pt; }
+  ul { margin: calc(2px * var(--s)) 0 0 15px; }
+  li { margin: calc(1px * var(--s)) 0; padding-left: 2px; }
   li::marker { color: var(--accent); }
 
-  .skills { display: grid; grid-template-columns: 1.4in 1fr; row-gap: 1px; column-gap: 8px; }
+  .skills { display: grid; grid-template-columns: 1.4in 1fr; row-gap: calc(2px * var(--s)); column-gap: 8px; }
   .skills dt { font-weight: 600; }
   .skills dd { color: #1f2937; }
 
@@ -125,18 +128,37 @@
   <div class="role-head"><div><span class="role-title">AAS, Computer Software Development</span> <span class="role-org">· Kirkwood Community College</span></div><div class="dates">2019</div></div>
 </main>
 <script>
-  // Safety net: if the content runs past one printed page, shrink it just enough to fit.
+  // Fill exactly one printed page: grow the spacing (and a little line height) until the
+  // content reaches the bottom of the page; if it's too long instead, shrink it to fit.
   (function () {
     const page = document.querySelector('.page');
-    const PRINTABLE_H = (11 - 0.8) * 96; // letter height minus top/bottom margins, in px
+    const TARGET = (11 - 0.8) * 96 - 8; // letter height minus top/bottom margins, in px, with a small buffer
+    const contentHeight = () =>
+      page.lastElementChild.getBoundingClientRect().bottom - page.firstElementChild.getBoundingClientRect().top;
+    const apply = t => {
+      page.style.setProperty('--s', (1 + 2.4 * t).toFixed(3));
+      page.style.setProperty('--lh', (0.12 * t).toFixed(3));
+    };
     const fit = () => {
       page.style.zoom = '';
-      const cs = getComputedStyle(page);
-      const content = page.scrollHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
-      if (content > PRINTABLE_H) page.style.zoom = (PRINTABLE_H / content * 0.98).toFixed(3);
+      apply(0);
+      if (contentHeight() > TARGET) {
+        page.style.zoom = (TARGET / contentHeight()).toFixed(3);
+        return;
+      }
+      let lo = 0, hi = 1;
+      apply(hi);
+      if (contentHeight() <= TARGET) return; // even max spacing fits; keep it
+      for (let i = 0; i < 18; i++) {
+        const mid = (lo + hi) / 2;
+        apply(mid);
+        if (contentHeight() <= TARGET) lo = mid; else hi = mid;
+      }
+      apply(lo);
     };
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit);
+    window.addEventListener('resize', fit);
     window.addEventListener('beforeprint', fit);
-    window.addEventListener('afterprint', () => { page.style.zoom = ''; });
   })();
 </script>
 </body>
