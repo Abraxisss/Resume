@@ -49,7 +49,7 @@
     root.innerHTML = `
         <a class="back-link reveal" href="projects.html#${p.id}">← All projects</a>
 
-        <header class="page-hero detail-hero reveal" id="top" data-path="overview">
+        <header class="page-hero detail-hero reveal" id="top" data-path="intro">
             <div class="project-meta"><span class="kind">${esc(p.kind)}</span><span class="status ${p.status.cls}">${esc(p.status.label)}</span></div>
             <h1>${esc(p.title)}</h1>
             <p class="lead">${p.tagline}</p>

@@ -528,8 +528,8 @@ footer a:hover { color: var(--accent); }
     pointer-events: none;
 }
 .path-rail > * { pointer-events: auto; }
-.rail-head { font-size: 0.75rem; color: var(--text-3); margin-bottom: 18px; white-space: nowrap; }
-.rail-head b { color: var(--accent); font-weight: 600; }
+.rail-head { font-size: 0.75rem; color: var(--text-3); margin-bottom: 18px; white-space: normal; line-height: 1.5; }
+.rail-head b { display: block; color: var(--accent); font-weight: 600; overflow-wrap: anywhere; }
 
 .rail-track {
     position: relative;

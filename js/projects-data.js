@@ -51,11 +51,11 @@ window.PROJECTS = [
   },
   {
     id: 'hyde-hq',
-    title: 'Hyde HQ',
+    title: 'Hyde Projects',
     kind: 'Hyde Renewables Engineering · Relay Department · IT',
     status: { label: 'In use · Beta', cls: 'live' },
-    tagline: 'Two tools I built for Hyde Renewables: Hyde HQ, which tracks every relay-enclosure build (status, bill of materials, shipping and cost, from design review to client delivery), and Mainframe, my IT inventory-tracking and ops system.',
-    images: ['images/projects/mainframe-1.png', 'images/projects/relay-tracker-1.png'],
+    tagline: 'Two internal tools I built for Hyde Renewables: Hyde HQ, which tracks every relay-enclosure build (status, bill of materials, shipping and cost, from design review to client delivery), and the IT Mainframe, my IT device inventory and ops system.',
+    images: ['images/projects/hyde-it-mainframe.png', 'images/projects/relay-tracker-1.png'],
     tags: ['Internal web app', 'Bills of materials', 'Cost tracking', 'Procurement', 'Shipping', 'IT inventory', 'Ops', 'Node.js', 'Self-hosted'],
     stats: [
       { n: '49', l: 'enclosures shipped' },
@@ -65,7 +65,7 @@ window.PROJECTS = [
     ],
     sections: [
       { title: 'Overview', paras: [
-        'As Procurement and Assembly Manager for the Relay Department, I review engineers\' relay-enclosure designs, then source and order every part on the bill of materials. Hyde HQ is the software I built to keep all of that straight: each build\'s status, shipping, bill of materials and cost.'
+        'As Procurement and Assembly Manager for the Relay Department, I review engineers\' relay-enclosure designs, then source and order every part on the bill of materials. Hyde HQ is the relay build tracker I built to keep all of that straight: each build\'s status, shipping, bill of materials and cost.'
       ] },
       { title: 'What it does', bullets: [
         '<strong>Relay registry:</strong> every build grouped by stage: pending review, awaiting materials, assembling, shipped and custom, with a search bar and filters for serial number and tracking.',
@@ -74,10 +74,10 @@ window.PROJECTS = [
         '<strong>Gateways:</strong> a module for the cellular gateway fleet and modems that give remote access to enclosures in the field.',
         '<strong>Equipment:</strong> a module for devices, staff and trainings.'
       ] },
-      { title: 'Mainframe: IT inventory and ops', paras: [
-        'Mainframe is the IT inventory-tracking and ops system that lives inside Hyde HQ. It runs on my own PC and I reach it from my phone over Tailscale.'
+      { title: 'IT Mainframe', paras: [
+        'The IT Mainframe is my IT device inventory-tracking and ops system, the companion to Hyde HQ. It runs on my own PC and I reach it from my phone over Tailscale.'
       ], bullets: [
-        '<strong>Device inventory:</strong> one place to track the devices and equipment I manage.',
+        '<strong>Device inventory:</strong> one place to track the devices and equipment I manage, with an overview of devices that need replacing and spares not assigned to anyone.',
         '<strong>Logins and access:</strong> per-person access, with changes waiting on my approval.',
         '<strong>Backups:</strong> nightly backups to Proton Drive, plus a settings screen for schedules and backups.'
       ] },
