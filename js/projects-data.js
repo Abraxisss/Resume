@@ -2,41 +2,12 @@
    Order here = prev/next order on the detail pages (matches the Projects page). */
 window.PROJECTS = [
   {
-    id: 'mainframe',
-    title: 'Mainframe',
-    kind: 'Hyde Renewables Engineering · Internal IT platform',
-    status: { label: 'In use', cls: 'live' },
-    tagline: 'The internal IT platform I built to run IT at a 30-person engineering firm: onboarding, offboarding, device inventory and IT tasks in one place.',
-    images: ['images/projects/mainframe-1.png', 'images/projects/mainframe-2.png', 'images/projects/mainframe-3.png'],
-    tags: ['Internal web app', 'Automation', 'Asana', 'Microsoft Entra ID', 'Intune', 'Google Workspace'],
-    stats: [
-      { n: '30', l: 'people supported' },
-      { n: '93', l: 'devices tracked' },
-    ],
-    sections: [
-      { title: 'Overview', paras: [
-        'Mainframe is an internal IT platform that automates onboarding and tracks inventory, offboarding checklists and IT tasks synced with Asana. It sits alongside the identity stack: Microsoft Entra ID and Intune, with Microsoft accounts provisioning Google Workspace.'
-      ] },
-      { title: 'What it does', bullets: [
-        '<strong>Onboarding:</strong> automates the setup steps for new hires.',
-        '<strong>Offboarding:</strong> checklists so nothing gets missed when someone leaves.',
-        '<strong>Device inventory:</strong> an overview of every device with tabs for all devices, devices that need replacing and spares, plus search by tag, name, user, location or specs. Devices flagged for replacement list the reason, such as an aging CPU.',
-        '<strong>IT tasks:</strong> tracked in Mainframe and synced with Asana.',
-        '<strong>People and places:</strong> sections for users, trainings, meetings and a desk map.',
-        '<strong>Field and supplies:</strong> sections for relays, modems and consumables.'
-      ] },
-      { title: 'My role', paras: [
-        'I designed and built Mainframe and run it day to day as the firm\'s Systems Administrator II.'
-      ] }
-    ]
-  },
-  {
     id: 'descent',
     title: 'Descent',
     kind: 'Quest Corp Creations · Video game',
     status: { label: 'In development', cls: 'dev' },
     tagline: 'A top-down 2D roguelike RPG built in Unity and headed for Steam. Lead a small party out of the city of Azuria through Azurestone Waystones to cleanse corrupted lands, one 20-wave Descent at a time.',
-    images: ['images/projects/descent-1.png', 'images/projects/descent-2.png', 'images/projects/descent-3.png'],
+    images: ['images/projects/descent-1.png', 'images/projects/descent-2.png', 'images/projects/descent-city-hub.jpg', 'images/projects/descent-waystone-map.jpg', 'images/projects/descent-ambush.jpg', 'images/projects/descent-hollow-root.jpg', 'images/projects/City_Hub_overview.png', 'images/projects/City_Hub_gameplay.png', 'images/projects/Verdant_Fields_overview.png', 'images/projects/Verdant_Fields_gameplay.png', 'images/projects/Shadowleaf_Forest_overview.png', 'images/projects/Shadowleaf_Forest_gameplay.png'],
     tags: ['Unity', '2D', 'Roguelike RPG', 'Pixel art', 'Project lead'],
     stats: [
       { n: '13', l: 'levels designed' },
@@ -81,11 +52,11 @@ window.PROJECTS = [
   {
     id: 'hyde-hq',
     title: 'Hyde HQ',
-    kind: 'Hyde Renewables Engineering · Relay Department',
+    kind: 'Hyde Renewables Engineering · Relay Department · IT',
     status: { label: 'In use · Beta', cls: 'live' },
-    tagline: 'The software I built to track every relay-enclosure build: its status, bill of materials, shipping and cost, from design review to client delivery.',
-    images: ['images/projects/relay-tracker-1.png', 'images/projects/relay-tracker-2.png'],
-    tags: ['Internal web app', 'Bills of materials', 'Cost tracking', 'Procurement', 'Shipping'],
+    tagline: 'The software I built to track every relay-enclosure build (its status, bill of materials, shipping and cost, from design review to client delivery), plus Mainframe, my IT inventory-tracking and ops system.',
+    images: ['images/projects/relay-tracker-1.png', 'images/projects/mainframe-1.png', 'images/projects/mainframe-2.png', 'images/projects/mainframe-3.png', 'images/projects/mainframe-4.png'],
+    tags: ['Internal web app', 'Bills of materials', 'Cost tracking', 'Procurement', 'Shipping', 'IT inventory', 'Ops', 'Node.js', 'Self-hosted'],
     stats: [
       { n: '49', l: 'enclosures shipped' },
       { n: '10', l: 'states' },
@@ -102,6 +73,13 @@ window.PROJECTS = [
         '<strong>Bills of materials:</strong> tabs for components, enclosures and consumables, the parts used to build each relay.',
         '<strong>Gateways:</strong> a module for the cellular gateway fleet and modems that give remote access to enclosures in the field.',
         '<strong>Equipment:</strong> a module for devices, staff and trainings.'
+      ] },
+      { title: 'Mainframe: IT inventory and ops', paras: [
+        'Mainframe is the IT inventory-tracking and ops system that lives inside Hyde HQ. It runs on my own PC and I reach it from my phone over Tailscale.'
+      ], bullets: [
+        '<strong>Device inventory:</strong> one place to track the devices and equipment I manage.',
+        '<strong>Logins and access:</strong> per-person access, with changes waiting on my approval.',
+        '<strong>Backups:</strong> nightly backups to Proton Drive, plus a settings screen for schedules and backups.'
       ] },
       { title: 'Results', bullets: [
         'Assembled and shipped 49 enclosures to clients in 10 states, about $264K in materials, with 22 more in progress.',
@@ -144,7 +122,7 @@ window.PROJECTS = [
     kind: 'Quest Corp Creations · Shopify store',
     status: { label: 'Live since Jan 2025', cls: 'live' },
     tagline: 'The company\'s Shopify store, built and run by me. It sells the games and is home to the lore of Questoria.',
-    images: ['images/projects/questcorp-store-1.png', 'images/projects/questcorp-store-2.png'],
+    images: ['images/projects/questcorp-store-1.png'],
     tags: ['Shopify', 'E-commerce', 'Web', 'Branding'],
     links: [{ label: 'questcorpcreations.com', url: 'https://questcorpcreations.com' }],
     stats: [
@@ -170,7 +148,7 @@ window.PROJECTS = [
     kind: 'Quest Corp Creations · Planning tool',
     status: { label: 'In use', cls: 'live' },
     tagline: 'A custom app I built that runs our game studio\'s AI-agent workflow. A manager agent breaks requests into tasks for specialist agents, and nothing changes until I approve the plan.',
-    images: ['images/projects/quest-room-1.png', 'images/projects/quest-room-2.png'],
+    images: ['images/projects/quest-room-1.png'],
     tags: ['AI agents', 'Workflow automation', 'Project management'],
     sections: [
       { title: 'Overview', paras: [
@@ -200,7 +178,7 @@ window.PROJECTS = [
     kind: 'Personal · AI agent hub',
     status: { label: 'In use', cls: 'live' },
     tagline: 'My personal command center: a team of AI agents working on top of my Anytype notes, each with its own job, coordinated by a manager agent.',
-    images: ['images/projects/hub-1.png', 'images/projects/hub-2.png', 'images/projects/hub-3.png'],
+    images: ['images/projects/hub-1.png'],
     tags: ['AI agents', 'Anytype', 'Automation', 'Dashboard'],
     sections: [
       { title: 'Overview', paras: [
@@ -221,6 +199,22 @@ window.PROJECTS = [
         'An "Ask the Manager anything" bar that routes requests to the right agent.',
         'Agents keep checklists I can tick off, and changes that matter wait for my approval.',
         'Connects to Quest Room, so the game team and the personal agents can pass work to each other.'
+      ] }
+    ]
+  },
+  {
+    id: 'house-of-knz',
+    title: 'House of KNZ',
+    kind: 'Personal · AI agent app',
+    status: { label: 'In use', cls: 'live' },
+    tagline: 'A self-hosted AI studio I built for my sister\'s small businesses: KNZ Photography, The Curio Club shop, and her life coaching.',
+    images: ['images/projects/house-of-knz-1.png', 'images/projects/house-of-knz-2.png', 'images/projects/house-of-knz-3.png', 'images/projects/house-of-knz-4.png'],
+    tags: ['Node.js', 'Express', 'Claude Agent SDK', 'Squarespace Commerce API', 'Gmail (IMAP/SMTP)', 'Meta Graph API', 'Tailscale', 'Windows Task Scheduler'],
+    sections: [
+      { title: 'What it does', paras: [
+        'A team of Claude agents handles the day-to-day work. A Manager sorts her idea dumps into tasks and hands work to specialist agents for social media, website copy, email, files and the print shop. Anything that goes public waits for her approval first.',
+        'It\'s connected to Squarespace, Gmail and Meta, pulls shop orders into a print queue, writes a morning brief and a Sunday plan email, and routes simple jobs to smaller models to keep costs down.',
+        'It runs on a home PC and she reaches it privately over Tailscale.'
       ] }
     ]
   },
