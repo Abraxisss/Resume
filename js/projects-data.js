@@ -7,7 +7,7 @@ window.PROJECTS = [
     kind: 'Quest Corp Creations · Video game',
     status: { label: 'In development', cls: 'dev' },
     tagline: 'A top-down 2D roguelike RPG built in Unity and headed for Steam. Lead a small party out of the city of Azuria through Azurestone Waystones to cleanse corrupted lands, one 20-wave Descent at a time.',
-    images: ['images/projects/descent-1.png', 'images/projects/descent-2.png', 'images/projects/descent-city-hub.jpg', 'images/projects/descent-waystone-map.jpg', 'images/projects/descent-ambush.jpg', 'images/projects/descent-hollow-root.jpg', 'images/projects/City_Hub_overview.png', 'images/projects/City_Hub_gameplay.png', 'images/projects/Verdant_Fields_overview.png', 'images/projects/Verdant_Fields_gameplay.png', 'images/projects/Shadowleaf_Forest_overview.png', 'images/projects/Shadowleaf_Forest_gameplay.png'],
+    images: ['images/projects/descent-hollow-root.jpg', 'images/projects/descent-1.png', 'images/projects/descent-2.png', 'images/projects/descent-city-hub.jpg', 'images/projects/descent-waystone-map.jpg', 'images/projects/descent-ambush.jpg', 'images/projects/City_Hub_overview.png', 'images/projects/City_Hub_gameplay.png', 'images/projects/Verdant_Fields_overview.png', 'images/projects/Verdant_Fields_gameplay.png', 'images/projects/Shadowleaf_Forest_overview.png', 'images/projects/Shadowleaf_Forest_gameplay.png'],
     tags: ['Unity', '2D', 'Roguelike RPG', 'Pixel art', 'Project lead'],
     stats: [
       { n: '13', l: 'levels designed' },
@@ -54,8 +54,8 @@ window.PROJECTS = [
     title: 'Hyde HQ',
     kind: 'Hyde Renewables Engineering · Relay Department · IT',
     status: { label: 'In use · Beta', cls: 'live' },
-    tagline: 'The software I built to track every relay-enclosure build (its status, bill of materials, shipping and cost, from design review to client delivery), plus Mainframe, my IT inventory-tracking and ops system.',
-    images: ['images/projects/relay-tracker-1.png', 'images/projects/mainframe-1.png', 'images/projects/mainframe-2.png', 'images/projects/mainframe-3.png', 'images/projects/mainframe-4.png'],
+    tagline: 'Two tools I built for Hyde Renewables: Hyde HQ, which tracks every relay-enclosure build (status, bill of materials, shipping and cost, from design review to client delivery), and Mainframe, my IT inventory-tracking and ops system.',
+    images: ['images/projects/mainframe-1.png', 'images/projects/relay-tracker-1.png'],
     tags: ['Internal web app', 'Bills of materials', 'Cost tracking', 'Procurement', 'Shipping', 'IT inventory', 'Ops', 'Node.js', 'Self-hosted'],
     stats: [
       { n: '49', l: 'enclosures shipped' },
@@ -147,28 +147,31 @@ window.PROJECTS = [
     title: 'Quest Room',
     kind: 'Quest Corp Creations · Planning tool',
     status: { label: 'In use', cls: 'live' },
-    tagline: 'A custom app I built that runs our game studio\'s AI-agent workflow. A manager agent breaks requests into tasks for specialist agents, and nothing changes until I approve the plan.',
-    images: ['images/projects/quest-room-1.png'],
+    tagline: 'A custom app I built that runs our game studio\'s AI-agent workflow across six projects. A manager agent breaks requests into tasks for specialist agents, and nothing changes until I approve the plan.',
+    images: ['images/projects/quest-room-home.jpg', 'images/projects/art-room.jpg'],
     tags: ['AI agents', 'Workflow automation', 'Project management'],
     sections: [
       { title: 'Overview', paras: [
         'Quest Room is where Quest Corp Creations plans and builds. I give it a request, and its manager agent splits the work into tasks for specialist agents, tracks them on a task board, and asks me to approve plans before any changes are made.'
       ] },
       { title: 'The agents', bullets: [
-        '<strong>Claude:</strong> plans the work and hands it out.',
-        '<strong>Anytype:</strong> keeps the lore and canon straight.',
+        '<strong>Manager:</strong> plans the work and hands it out.',
+        '<strong>AnyType:</strong> keeps the lore and canon straight.',
         '<strong>Unity:</strong> builds the games in Unity.',
-        '<strong>PixelLab:</strong> makes the pixel art and sounds.',
+        '<strong>Pixellab:</strong> makes the pixel art and sounds.',
         '<strong>Shopify:</strong> runs the store site.',
         '<strong>Card Design:</strong> lays out the print cards.',
         '<strong>Playtest:</strong> plays the card game over and over to test balance.'
       ] },
       { title: 'Inside the app', bullets: [
+        '<strong>Projects:</strong> Descent, Inquisition, the digital card game, Questbonk, Axis and the Questoria lore site, each with its own task board and gameplan.',
         '<strong>Approvals:</strong> the history of plans and the ones waiting on me.',
         '<strong>What I need:</strong> decisions and tests that need my input.',
-        '<strong>Gameplan:</strong> what\'s done, in progress and next.',
-        '<strong>Review:</strong> print-ready game pieces to check.',
-        'Background jobs and task boards.'
+        '<strong>Gameplan:</strong> what\'s done, in progress and next, per project.',
+        '<strong>Review:</strong> print-ready game pieces to check, with notes.',
+        '<strong>Meetings and NPCs:</strong> Monday and monthly meeting pages, plus a page for every Descent NPC.',
+        '<strong>Art Room:</strong> review pages for print-ready card images, plus NPC pages where I pick the sprite for each character and review candidate cards.',
+        '<strong>Agent kit:</strong> each agent\'s model, rules, notebook and spend.'
       ] }
     ]
   },
@@ -177,25 +180,25 @@ window.PROJECTS = [
     title: 'Hub of Abraxis',
     kind: 'Personal · AI agent hub',
     status: { label: 'In use', cls: 'live' },
-    tagline: 'My personal command center: a team of AI agents working on top of my Anytype notes, each with its own job, coordinated by a manager agent.',
-    images: ['images/projects/hub-1.png'],
-    tags: ['AI agents', 'Anytype', 'Automation', 'Dashboard'],
+    tagline: 'My personal command center, part of Mainframe: a team of AI agents that each own one area of my life, coordinated by a manager agent.',
+    images: ['images/projects/hub-home.jpg'],
+    tags: ['AI agents', 'Automation', 'Dashboard'],
     sections: [
       { title: 'Overview', paras: [
-        'The Hub of Abraxis brings my day into one place. Each agent owns one area of my life and keeps its part of my Anytype notes up to date, and a manager agent routes requests and keeps everything tidy.'
+        'The Hub of Abraxis brings my day into one place. Each agent owns one area of my life and keeps its part of my data up to date, and a manager agent routes requests, keeps notes and builds a daily agenda.'
       ] },
       { title: 'The agents', bullets: [
-        '<strong>Manager:</strong> alerts, and keeps Anytype tidy.',
-        '<strong>Financials:</strong> the budget.',
-        '<strong>Investments:</strong> retirement and investment accounts.',
+        '<strong>Manager:</strong> alerts, notes and the daily agenda.',
+        '<strong>Finance:</strong> banking, retirement and investment accounts, and the budget by pay period.',
         '<strong>Media Library:</strong> games, TV and anime.',
-        '<strong>Trainer:</strong> workouts and a daily plan.',
-        '<strong>Print Shop:</strong> 3D prints and business notes.',
+        '<strong>Trainer:</strong> my workout library and a daily workout.',
+        '<strong>Trip Planning:</strong> itineraries, bookings and packing.',
         '<strong>Career:</strong> my resume, this website and job prep.'
       ] },
       { title: 'What it does', bullets: [
-        'A home page with a "Today" row: today\'s workout, what to watch next, the print queue and finances.',
-        'A to-do list, and alerts that also reach my phone.',
+        'A home page with a daily briefing and a "Today" row: today\'s workout, what to watch next and finances, plus the weather.',
+        'A daily agenda page and a to-do list synced to my phone.',
+        'Alerts that also reach my phone.',
         'An "Ask the Manager anything" bar that routes requests to the right agent.',
         'Agents keep checklists I can tick off, and changes that matter wait for my approval.',
         'Connects to Quest Room, so the game team and the personal agents can pass work to each other.'
